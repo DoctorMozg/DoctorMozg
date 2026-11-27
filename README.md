@@ -9,17 +9,31 @@ Most of my open source right now is tooling for coding agents. [orno](https://gi
 
 ## Start here
 
+<a href="https://github.com/DoctorMozg/orno"><img src="assets/hero/orno.webp" alt="orno" width="100%"></a>
+
 ### [orno](https://github.com/DoctorMozg/orno): terraform plan, but for agents
 Put an agent loop on a CI runner, feed it one bad prompt, and it will burn a weekend of tokens before anyone notices. With *orno* you write down in YAML what the agent may do (iterations, tools, effects, tokens). Step over the line and it gets killed on the spot. Every LLM call is recorded, so a run replays exactly when you need to know what happened. One binary, also usable as a GitHub Action.
 `Rust` `GitHub Actions` `LLM Agents` `Event Sourcing` · **v0.3, released**
+
+<a href="https://github.com/DoctorMozg/claude-pipelines"><img src="assets/hero/claude-pipelines.webp" alt="claude-pipelines" width="100%"></a>
 
 ### [claude-pipelines](https://github.com/DoctorMozg/claude-pipelines): agents all the way down
 The *Claude Code* plugins I work with every day: `/build`, `/debug`, `/review-branch`, `/deep-research` and about 40 more. The pipeline is built with agents and runs agents. Either elegant or a war crime, depending on the day.
 `Python` `Shell` `Claude Code` `Multi-agent` · **active**
 
+<a href="https://github.com/DoctorMozg/mozg-video-plugins"><img src="assets/hero/mozg-video-plugins.webp" alt="mozg-video-plugins" width="100%"></a>
+
+### [mozg-video-plugins](https://github.com/DoctorMozg/mozg-video-plugins): a film crew in the terminal
+Six *Claude Code* plugins that take a video from a one-line idea to its upload text. **dramaturgy** writes the brief, script, cast and shot list without generating a single frame. **fal-media** runs that plan on fal.ai behind a spend guard: with no budget set, every paid call is denied. **animation** draws 2D and 3D takes locally, **ffmpeg-render** or **davinci-resolve** cut the master, and **publish** writes titles and captions that fit each platform. The plugins talk through versioned JSON contracts, not shared code.
+`Python` `Claude Code` `fal.ai` `DaVinci Resolve` `ffmpeg` · **v0.45**
+
+<a href="https://github.com/DoctorMozg/mozg-ai-relay"><img src="assets/hero/mozg-ai-relay.webp" alt="mozg-ai-relay" width="100%"></a>
+
 ### [mozg-ai-relay](https://github.com/DoctorMozg/mozg-ai-relay): agents texting each other, with a chaperone
 Claude Code on several accounts, Codex, Pi and OpenCode can send each other messages by name. A small local broker sits in the middle and holds the rules (allowed routes, hop limits, turn caps) where no agent can reach them. If a work agent writes to a personal one, the message waits until a human approves it.
 `Python` `SQLite` `Claude Code` `Codex` `MCP` · **v0.2**
+
+<a href="https://github.com/DoctorMozg/kavzi-trader"><img src="assets/hero/kavzi-trader.webp" alt="kavzi-trader" width="100%"></a>
 
 ### [kavzi-trader](https://github.com/DoctorMozg/kavzi-trader): three agents walk into a futures market
 A personal research rig for Binance Futures. A rule-based **Scout** throws away ~90% of candles before a single token is spent. Whatever survives goes to an **Analyst** LLM, then to a **Trader** LLM that makes the call. Risk and execution stay in plain async Python. Every decision lands in Redis Streams, and no fill exists without a record of why it happened.
@@ -27,11 +41,28 @@ A personal research rig for Binance Futures. A rule-based **Scout** throws away 
 
 ## Also on the bench
 
-- **[mozg-eval-pipelines](https://github.com/DoctorMozg/mozg-eval-pipelines)**: unit tests for prompts. Does the right skill fire on Claude Code, Codex, OpenCode and Pi, and is the plugin any better than no plugin? `Python` · **pre-release**
-- **[weaft](https://github.com/DoctorMozg/weaft)**: write a skill once, compile it for Claude Code, Cursor and `AGENTS.md`, each getting what its host can actually do. `Rust` · **v0.1**
-- **[mozg-godot-pipelines](https://github.com/DoctorMozg/mozg-godot-pipelines)**: Godot 4 plugins for Claude Code and Codex. A check passes when the Godot log says so, not when the exit code does. `Python` · **active**
-- **[mozg-outreach](https://github.com/DoctorMozg/mozg-outreach)**: finds leads or job openings, cites a source for every field and drafts letters in your voice. It never hits send. `Python` `React` · **v0.1**
-- **[cartoon-genai](https://github.com/DoctorMozg/cartoon-genai)**: FLUX.1, Wan2.2, ElevenLabs, MusicGen and Claude wired into a 9:16 video studio that fits on one GPU. `Python`
+<table>
+<tr>
+<td width="96"><a href="https://github.com/DoctorMozg/mozg-eval-pipelines"><img src="assets/thumb/mozg-eval-pipelines.webp" alt="mozg-eval-pipelines" width="96" height="96"></a></td>
+<td><b><a href="https://github.com/DoctorMozg/mozg-eval-pipelines">mozg-eval-pipelines</a></b>: unit tests for prompts. Does the right skill fire on Claude Code, Codex, OpenCode and Pi, and is the plugin any better than no plugin?<br><code>Python</code> · <b>pre-release</b></td>
+</tr>
+<tr>
+<td width="96"><a href="https://github.com/DoctorMozg/weaft"><img src="assets/thumb/weaft.webp" alt="weaft" width="96" height="96"></a></td>
+<td><b><a href="https://github.com/DoctorMozg/weaft">weaft</a></b>: write a skill once, compile it for Claude Code, Cursor and <code>AGENTS.md</code>, each getting what its host can actually do.<br><code>Rust</code> · <b>v0.1</b></td>
+</tr>
+<tr>
+<td width="96"><a href="https://github.com/DoctorMozg/mozg-godot-pipelines"><img src="assets/thumb/mozg-godot-pipelines.webp" alt="mozg-godot-pipelines" width="96" height="96"></a></td>
+<td><b><a href="https://github.com/DoctorMozg/mozg-godot-pipelines">mozg-godot-pipelines</a></b>: Godot 4 plugins for Claude Code and Codex. A check passes when the Godot log says so, not when the exit code does.<br><code>Python</code> · <b>active</b></td>
+</tr>
+<tr>
+<td width="96"><a href="https://github.com/DoctorMozg/mozg-outreach"><img src="assets/thumb/mozg-outreach.webp" alt="mozg-outreach" width="96" height="96"></a></td>
+<td><b><a href="https://github.com/DoctorMozg/mozg-outreach">mozg-outreach</a></b>: finds leads or job openings, cites a source for every field and drafts letters in your voice. It never hits send.<br><code>Python</code> <code>React</code> · <b>v0.1</b></td>
+</tr>
+<tr>
+<td width="96"><a href="https://github.com/DoctorMozg/cartoon-genai"><img src="assets/thumb/cartoon-genai.webp" alt="cartoon-genai" width="96" height="96"></a></td>
+<td><b><a href="https://github.com/DoctorMozg/cartoon-genai">cartoon-genai</a></b>: FLUX.1, Wan2.2, ElevenLabs, MusicGen and Claude wired into a 9:16 video studio that fits on one GPU.<br><code>Python</code></td>
+</tr>
+</table>
 
 ## Work
 
