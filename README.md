@@ -2,7 +2,7 @@
 
 19 years across full-stack and AI/ML.
 I build the plumbing under LLM-powered products: agent runtimes, trading systems and media pipelines.
-Most of my open source right now is tooling for coding agents. [orno](https://github.com/DoctorMozg/orno) enforces a contract at runtime, [mozg-ai-relay](https://github.com/DoctorMozg/mozg-ai-relay) relays messages between Claude Code, Codex and friends, [mozg-eval-pipelines](https://github.com/DoctorMozg/mozg-eval-pipelines) runs evals for skills, and [weaft](https://github.com/DoctorMozg/weaft) compiles them.
+Most of my open source right now is tooling for coding agents. [orno](https://github.com/DoctorMozg/orno) runs agent workflows as code you can replay and resume, [mozg-ai-relay](https://github.com/DoctorMozg/mozg-ai-relay) relays messages between Claude Code, Codex and friends, [mozg-eval-pipelines](https://github.com/DoctorMozg/mozg-eval-pipelines) runs evals for skills, and [weaft](https://github.com/DoctorMozg/weaft) compiles them.
 
 **Python, Rust, TypeScript, C/C++.**
 *LLM agent infrastructure · agent evals · RAG systems · gRPC services · trading automation · GenAI media pipelines.*
@@ -11,9 +11,9 @@ Most of my open source right now is tooling for coding agents. [orno](https://gi
 
 <a href="https://github.com/DoctorMozg/orno"><img src="assets/hero/orno.webp" alt="orno" width="100%"></a>
 
-### [orno](https://github.com/DoctorMozg/orno): terraform plan, but for agents
-Put an agent loop on a CI runner, feed it one bad prompt, and it will burn a weekend of tokens before anyone notices. With *orno* you write down in YAML what the agent may do (iterations, tools, effects, tokens). Step over the line and it gets killed on the spot. Every LLM call is recorded, so a run replays exactly when you need to know what happened. One binary, also usable as a GitHub Action.
-`Rust` `GitHub Actions` `LLM Agents` `Event Sourcing` · **v0.3, released**
+### [orno](https://github.com/DoctorMozg/orno): snapshot tests for agent workflows
+Agent runs that nobody watches are improvised transcripts: you learn what they cost after the bill, and last Thursday's failure can't be reproduced. With *orno* the workflow is one JavaScript file. `plan()` declares what the agents may do (tools, effects, tokens, dollars), and `run()` makes the calls. Every call is recorded, so `orno replay` reruns the whole thing offline with no API key, and a changed prompt fails loudly instead of quietly going live. Kill a run at call 19 of 23, `--resume`, and pay for 4. Parallel coders get their own git worktrees, and only work that passes the tests gets merged. One Rust binary for CI, cron or tests, plus SDKs for Node and Python.
+`Rust` `JavaScript` `LLM Agents` `Record/Replay` · **v2.3, released**
 
 <a href="https://github.com/DoctorMozg/claude-pipelines"><img src="assets/hero/claude-pipelines.webp" alt="claude-pipelines" width="100%"></a>
 
