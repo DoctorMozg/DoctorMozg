@@ -15,6 +15,12 @@ Most of my open source right now is tooling for coding agents. [orno](https://gi
 Agent runs that nobody watches are improvised transcripts: you learn what they cost after the bill, and last Thursday's failure can't be reproduced. With *orno* the workflow is one JavaScript file. `plan()` declares what the agents may do (tools, effects, tokens, dollars), and `run()` makes the calls. Every call is recorded, so `orno replay` reruns the whole thing offline with no API key, and a changed prompt fails loudly instead of quietly going live. Kill a run at call 19 of 23, `--resume`, and pay for 4. Parallel coders get their own git worktrees, and only work that passes the tests gets merged. One Rust binary for CI, cron or tests, plus SDKs for Node and Python.
 `Rust` `JavaScript` `LLM Agents` `Record/Replay` · **v2.3, released**
 
+<a href="https://github.com/DoctorMozg/mozg-eval-pipelines"><img src="assets/hero/mozg-eval-pipelines.webp" alt="mozg-eval-pipelines" width="100%"></a>
+
+### [mozg-eval-pipelines](https://github.com/DoctorMozg/mozg-eval-pipelines): unit tests for prompts
+A skill that fires on the wrong question fails quietly, and you only notice when the agent does something odd. *mozg-eval* puts a number on it. One YAML case file runs on Claude Code, Codex CLI, OpenCode and Pi and answers three questions: does the right skill fire and stay silent on near-misses, does the agent do the job once it fires, and is the setup any better than the bare agent. You get precision, recall and confidence intervals, A/B runs between two setups, JUnit for CI and a GitHub Action. A demo case catches a misrouted skill, fails, and passes again after a two-line fix to the skill's description.
+`Python` `Claude Code` `Codex` `Evals` `PydanticAI` · **v0.3, on PyPI**
+
 <a href="https://github.com/DoctorMozg/claude-pipelines"><img src="assets/hero/claude-pipelines.webp" alt="claude-pipelines" width="100%"></a>
 
 ### [claude-pipelines](https://github.com/DoctorMozg/claude-pipelines): agents all the way down
@@ -42,10 +48,6 @@ A personal research rig for Binance Futures. A rule-based **Scout** throws away 
 ## Also on the bench
 
 <table>
-<tr>
-<td width="96"><a href="https://github.com/DoctorMozg/mozg-eval-pipelines"><img src="assets/thumb/mozg-eval-pipelines.webp" alt="mozg-eval-pipelines" width="96" height="96"></a></td>
-<td><b><a href="https://github.com/DoctorMozg/mozg-eval-pipelines">mozg-eval-pipelines</a></b>: unit tests for prompts. Does the right skill fire on Claude Code, Codex, OpenCode and Pi, and is the plugin any better than no plugin?<br><code>Python</code> · <b>pre-release</b></td>
-</tr>
 <tr>
 <td width="96"><a href="https://github.com/DoctorMozg/weaft"><img src="assets/thumb/weaft.webp" alt="weaft" width="96" height="96"></a></td>
 <td><b><a href="https://github.com/DoctorMozg/weaft">weaft</a></b>: write a skill once, compile it for Claude Code, Cursor and <code>AGENTS.md</code>, each getting what its host can actually do.<br><code>Rust</code> · <b>v0.1</b></td>
